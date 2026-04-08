@@ -1,0 +1,269 @@
+﻿140226
+	LEARNED HOW TO USE GRIDS
+
+150226
+	cannot use the sophisticated screen
+	splitting the screens when making the objects
+	learning how to use the codes, mvvm, drafting how it links between xaml n cs
+	learned the diff between public n internal keyword
+
+	im trying to learn data binding 
+	need to learn about c# getter setter
+	it feels we need to do a more manual approach like java
+
+
+	160226
+	i understand the oop structure of my app
+	now need to redesign the screens
+	c# is almost like java n i still rmb java. literally building the oop classes from memory
+
+
+	25-2
+	for styles i plan to make an external stylesheet, a clone of the default, then do it there
+	just drew a diagram of how the navigation currently runs between pages
+	i have a goal to achieve for the next scrum, to show that i can make a new day object n show it on the home screen
+
+	i dont see myself using hot reload
+
+	27-2
+	trying to make a page.cs access var from mainpage.cs
+	    // now we put the user timetable data in here, separate from the main page
+		### figured out something about mvvm
+			a seprate mvvm cs script will be the class for the mvvm. this class will hold the data
+			when the main page is born, it will create an instance of the mvvvm to hold the data with data binding
+			when moving to another page, send that data as the parameter when that page is created
+			use pop async to remove the top stack
+
+			mvvm should be ok, now need to handle object data
+			so now its from the oop point of view, but need a way to test the mvvm also
+
+		NOW I UNDERSTAND MVVM, THE TESTING  WORKS
+		note how u need to do binding, to the shared public var, mode 2 way
+
+
+		2-3
+		trying to make label update with date input
+		afterwards we set data in the object
+
+		strings will work but date will not, the current problem
+	solved -		NOW HAVE TO USE DATETIME FOR THE DATEPICKER TO WORK
+	for the time, use timepicker tag n timespan datatype
+
+	current tasklist
+		make ui flow of making n editing days n events
+		code the oop database to get the data
+		have elements appear based on database, appear if data is present
+
+	also did a push to github
+
+
+030326
+	instead of deleting test codes, will just leave them alone
+	note to self: the point of border tag in the grid is to give padding n styling
+	will remove all the x:name for now
+
+	now making the new code for the new wireframe
+	removed the test string eventually
+
+	NOW I NEED TO MAKE GRID DISPLAY ONLY IF THE DATA  OBJECT HAS THE DATA, WHICH MEANS NEED TO PUT DATA INTO THE ACTUAL OBJECT
+	cuz currently its in lik the test var
+
+	might remove redundant comments soon
+	my java oop is very strong, need not debug for the oop classes n methods
+	
+	i have  a feeling i need to get them by the index, so the day n event objects themselves will hold their own index, for reference
+
+
+	so to get the object in xaml, use the public property  n dot notation. can get the index by []
+
+	currently the oop structure is abit deep
+
+	4-3
+	attempt to make data with the oop n get it
+	current tasks;
+		get the data from the oop object n display it on xaml, test data made
+
+		// now need to redo the oop structure, make everything public with the {get;set;}
+		only the root is private with the public property
+
+		move the list of day object to mvvm.cs instead of having another layer
+
+		for reflection report, need to explain why we changed the wireframe so much
+
+		so, it couldnt show cuz the label tag was wrong
+		now its an index out of bound on the event constructor
+
+		ok, need not touch oop strucutre, now working
+		i losing time from careless syntax mistakes
+
+		tasklist;
+		from new day page, input data to add day n events to object
+		show the new data if its there
+
+
+
+		18-3
+		worked on tasklist
+		made a way to add data from new page but need to prove
+			now lets think that it works
+			trying to debug with printing but its not working
+			but for the test labels, its not updating, lets try to use observable collection
+			observable collection in c# will work with collection view in xaml
+			at this point, have to stop using java style, c# has its own style
+			one observable collection in c# to one collection view in xaml
+
+			the events is its own observable collection
+
+			AT THIS POINT, adding day doesnt really put in the data input, but object created
+			//styling should be worked on also
+
+			now date works, need to do for time n event
+
+			OK, now if u make new day + default first event, will go into oop object n update on screen. done with observable collections n c# oop coding styles
+			//now can make a butto to add event in a day
+
+			//current holes
+				can add duplicate day
+				cannot delete nor edit anything yet
+				no checkbox to mark task done
+
+				I FORGOT ABOUT MY SPECIAL FEATURE - THE RECURRING LABELS
+
+				just had lunch;
+					lets make the data saver an object
+
+					the mvvm now will store the data saver object, which has its own class script
+					will make it save data when adding new thing n clicking submit
+
+
+19-3
+it can save when debugging, it just dooesnt actually save between tests, so i cant tell if it loads
+
+ok now can, but cannot write cuz the code was shifted
+ok now fully working
+
+now trying to make that grid for the front page
+
+
+
+20-3
+- making page look better with grids
+now it looks much better
+
+NEXT TASK - ADD BUTTON TO ADD MORE EVENTS TO DAY
+clean redundant code
+
+using popup box to add them, it needs a community tookit thign
+using CommunityToolkit.Maui;
+
+currently stuck we the codes, the ai is hallucinating
+good thing i can use youtube videos, my skills i have had all this while
+couldnt use ai for help with the popups
+
+so the problem was popup and getting the button to work in the collection views
+// at this rate, we can try to have 'new events' to a separate page like the new day, just that the input for the day is dropdown box of the day objects
+
+
+
+21-3
+about to start for recording but suddenly cannot built
+ok, had to delete things that didnt work
+
+24-3
+making a new page to add event instead
+now making the picker show the object
+cannot take the oop object
+work, now need show the name or the date
+
+adding of event to day - should be working
+was fixing a bug where no input would go through
+
+now fully working - user can add more event to date
+
+
+NEXT; - edit n delete data
+maybe we could have the button stay on screen while the list scrolls
+note that the observable collections will automatically shift items when something is deleted
+## i have a feeling it would crash if there wasnt any day object inside on the first try, they may not be any object for the other methods to work on
+made a code for  that, should be working
+
+now making page to delete data, then will do editing
+now can remove date. though be careful when theres no data, it could crash, consider a try catch statement for those
+
+	5.30pm, now the system can add day, add more events, remove a day
+	now trying to have editing, user choose a day n event, the editDay.xaml
+
+
+	1/4
+		now, it cannot get the list of events from the list of days
+		problem solved, was binding wrongly
+
+		now make input page to edit detail. im making editday push to editdetail
+		made the page, now when i click ok it has to update the data n pop async
+		code now can call method thats suppose to update data
+
+		// now the data is actually saving, but not updating when u return to main page
+
+		now can edit event
+		now can remove event
+
+
+		// now the app can add day, add/remove/edit events into day, remove day
+		next - edit day's date var, will use a page for this
+		// now can edit date
+
+2-4
+we gonna have light n dark theme, for preferences
+ tasklist;
+ - make color key in colors.xaml for the different things
+ - make for light theme
+ - use the styles binding to trigger between light n dark
+ - make this a preference user can set
+
+ got the border to work within themes, now making color look better
+
+ works, now making the full dark theme for all pages
+ i know how to do all the styling n making it look nice, buttons could use some colors also
+
+ style complete, tho the code is repeating itself
+
+/// now making page for preferences, will save into the calandar json
+will use a bool to handle this instead
+
+the switch and saving of preference is working but the switch doesnt start with the correct state
+
+//fixed
+
+
+### next - second native feature, orientation, when landscape, focus mode
+- feature now works, so now u can add things on the focus screen 
+
+
+# to do list;
+- recurring labels feature
+- focus mode screen
+- clean codes
+- error prevention
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

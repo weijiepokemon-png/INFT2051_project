@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="INFT2051.MainPage"
+			 xmlns:local="clr-namespace:INFT2051">
+
+
+	<ScrollView>
+	<VerticalStackLayout>
+        
+        <!-- this top part is fucking messy, plz rearrange-->
+            <Label
+                Text="rotate to landscape to toggle focus mode!"
+                
+                />
+
+            <Button
+			Text="PREFERENCES"
+				Clicked="preferences"
+				HorizontalOptions="Center"
+			/>
+
+
+		<Button
+			x:Name="addDayButton"
+			Text="ADD DAY"
+			Clicked="makeNewDay"
+			HorizontalOptions="Center"
+			/>
+
+
+		<Button
+	Text="edit day"
+	Clicked="kill_day"
+	HorizontalOptions="Center"
+	/>
+		
+		
+			<Button
+	Text="ADD EVENT"
+	Clicked="makeNewEvent"
+	HorizontalOptions="Center"
+	/>
+		
+		
+		<Button
+	Text="edit event"
+	Clicked="edit_day"
+	HorizontalOptions="Center"
+	/>
+
+
+		<!-- the collection view, for the black calandar collection ==========================================-->
+		<CollectionView ItemsSource="{Binding outsourcedData.blackCalandar }"
+						SelectionMode="None"
+						Margin="25">
+			
+
+			
+			<!-- template for days-->
+			<CollectionView.ItemTemplate> 
+				<DataTemplate>
+
+					<Grid >
+						<VerticalStackLayout  Margin="0,0,0,30">
+							<Border Padding="5"
+							Margin="0"
+							HorizontalOptions="Fill"
+							VerticalOptions="Fill"
+							>
+								
+								
+								
+								
+							<!-- date-->
+							<Label Text="{Binding date, StringFormat='{0:dd/MM/yyyy}'}"
+								   FontAttributes="Bold"
+								   HorizontalOptions="Center"/>
+							</Border>
+							
+							
+<!--  ====================    THE EVENT LIST IS ANOTHER OBSERAVABLE COLLECTION, another collection with a button for adding new event =================-->
+							<CollectionView ItemsSource="{Binding blackTimetable }"
+											SelectionMode="None"
+											InputTransparent="True">
+
+								<!-- template for events-->
+								<CollectionView.ItemTemplate>
+									<DataTemplate>
+
+										<Grid  ColumnDefinitions="3*, 7*" InputTransparent="False">
+											
+												
+
+												<!-- time-->
+												<Border Padding="5"
+												Margin="0"
+												HorizontalOptions="Fill"
+												VerticalOptions="Fill"
+												
+														Grid.Column="0"
+														
+														>
+													
+												<Label Text="{Binding blackTime, StringFormat='{0:hh\\:mm}'}"
+													   HorizontalOptions="Center"
+													   								   FontAttributes="Bold"
+/>
+												</Border>
+												
+
+
+												<!-- description-->
+												
+												<Border Padding="5"
+												Margin="0"
+												HorizontalOptions="Fill"
+												VerticalOptions="Fill"
+												
+														Grid.Column="1"
+														>
+													
+												<Label Text="{Binding blackDescription}"
+													   
+													   HorizontalOptions="Center"/>
+												</Border>
+											
+										
+											
+												
+
+											
+										</Grid>
+										
+									</DataTemplate>
+								</CollectionView.ItemTemplate>
+
+								<CollectionView.EmptyView>
+									<!-- if got day but no events-->
+
+
+
+									<Border Padding="5"
+									Margin="0"
+									HorizontalOptions="Fill"
+									VerticalOptions="Fill">
+
+										<Label Text="no events..."
+									   HorizontalOptions="Center"
+									   VerticalOptions="Center" />
+									</Border>
+									
+									
+								</CollectionView.EmptyView>
+							</CollectionView>
+						
+
+
+												
+							
+							
+							
+							
+							
+						</VerticalStackLayout>
+					</Grid>
+						
+				</DataTemplate>
+			</CollectionView.ItemTemplate>
+
+			<CollectionView.EmptyView> <!-- if no days -->
+
+				<Border Padding="5"
+				Margin="0"
+				HorizontalOptions="Fill"
+				VerticalOptions="Fill">
+
+					<Label Text="no days..."
+				   HorizontalOptions="Center"
+				   VerticalOptions="Center" />
+				</Border>
+
+			</CollectionView.EmptyView>
+		</CollectionView>
+		
+	<!-- END OF DATA TEMPLATES ===================================================-->
+
+	
+	
+	</VerticalStackLayout>
+	</ScrollView>
+
+
+</ContentPage>
+

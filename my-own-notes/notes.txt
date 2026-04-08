@@ -1,0 +1,64 @@
+app idea;
+// MUST USE THE 2 NATIVE FEATURES
+
+trace together app
+army whatsapp, for nsf
+security related, national scale
+game
+
+mosquito app - ppl can write area with mosquito hotspot n phone will notify when in the area [too much due to gps n maps]
+
+timetable app - make an RO for the day with weekly daily events [good, uses notification, storage, vibration]
+
+habit tracker
+journal
+emergency utility app
+
+"black marble" - fuse timetable, study tracker, habit tracker , journal
+[shake -> log tasks done, notification, local storage] [orientation - portrait: timetable, landscape: statistics]
+[focus mode, self-accountability logging when user is distracted]
+[motivational quotes]
+
+### the black marble idea is currently best
+
+NATIVE FEATURE;
+ Camera
+ GPS, map, geocoding [too much]
+ Compass, magnetometer [too much]
+ Accelerometer
+ Gyroscope
+ Bluetooth [hard]
+ Vibration
+Flashlight
+
+storage
+ notification
+
+device orientation
+shake input
+
+
+details;
+make an app of ur choice
+maui.net, c#, xaml
+2 native features
+only with techniques from module
+
+INDIVIDUAL
+github
+
+need to get 100% for a pre-assignment quiz before getting the breif
+
+
+
+submission timeline;
+assignment 1 - scrum check in, git commits, reflection
+due wk 3 6 9 11, IS THE COMPULSORY REQUIREMENTS
+
+assignment 2 - progress demo
+wk 7
+code n recorded demo submission
+
+assignment 3 - final demo
+wk 12
+code, documentaton, recorded demo submission

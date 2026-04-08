@@ -1,0 +1,40 @@
+xaml - lik ui for the app, follow html xml style markup languages
+
+maui - runs the app
+
+c# - app code, functions
+
+
+
+
+name of app?
+wat is the app about? wat does it help u with? wat is it for?
+target audience?
+why would they use ur app???
+core features??
+the 2 native features???
+extra features if u feel lik it??
+info the app need to store?
+main task user does in app?
+how many screens eg home page, details page
+reference similar apps out there
+how it urs diff or better, unique selling point
+most important feature if everything else is gone
+emotional, vibe, mood of the app
+colors of the app
+type of fonts
+ur inspirations for the visual color designs
+is the app more light or dark ui mode
+wat does it feel like for the user to use
+wat inspired ur overall app idea
+
+
+features;
+set time , activity
+prelabeled activity, user can add new activity
+
+no login
+
+get the aestatics n wireframe
+quick way to edit timetable activity
+meaningful label n button names in wireframe presentation

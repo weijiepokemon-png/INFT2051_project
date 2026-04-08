@@ -1,0 +1,1518 @@
+Opening c# file
+Click that below, c# source file, cannot open from editor
+
+ 
+
+Open the project file
+ 
+Similiarity with java n C
+Here are some key similarities between C#, C, and Java:
+•	Basic syntax: The use of curly braces {} to define code blocks, semicolons to terminate statements, and keywords like if, else, for, and while are common to all three languages.
+•	Data types: C#, C, and Java share similar basic data types like int, float, double, char, and bool.
+•	Operators: Arithmetic, comparison, and logical operators work similarly in all three languages.
+•	Control flow statements: The way control flow statements like if-else, switch-case, for, while, and do-while are used is quite similar.
+•	Object-oriented programming concepts: C# and Java are object-oriented languages, and they share concepts like classes, objects, inheritance, polymorphism, and encapsulation.
+Build failure
+Why a C# Build Can Fail But Still Run
+A build failure in C# typically indicates a compilation error, meaning the compiler couldn't successfully translate your code into executable machine code. However, there are a few scenarios where a build might fail but the program still runs:
+1. Warnings vs. Errors:
+•	Warnings: These are potential issues that the compiler identifies but doesn't prevent the build process from completing.
+•	Errors: These are critical issues that prevent the compiler from generating executable code.
+•	A build might fail due to warnings, but if the warnings aren't critical, the resulting executable might still run. However, it's recommended to address warnings to ensure code quality and avoid potential future issues.
+2. Partial Compilation:
+•	In some cases, the compiler might be able to compile parts of your code, even if there are errors in other parts.
+•	If the part containing the Main method compiles successfully, the program can still run. However, you'll likely encounter runtime errors or unexpected behavior in other parts of the program.
+3. Outdated or Corrupted Build Artifacts:
+•	Sometimes, outdated or corrupted build artifacts can cause build failures.
+•	Cleaning the build output and rebuilding the project can often resolve these issues.
+4. Configuration Issues:
+•	Incorrect project settings, missing references, or other configuration problems can lead to build failures.
+•	Double-checking project settings and ensuring all necessary references are included can help resolve these issues.
+To troubleshoot build failures in C#, consider the following:
+1.	Check the Error List: Visual Studio's Error List window provides detailed information about errors and warnings.
+2.	Review the Code: Look for syntax errors, missing semicolons, or incorrect variable declarations.
+3.	Clean and Rebuild: Clean the project to remove old build artifacts and then rebuild it to ensure a fresh compilation.
+4.	Check References and NuGet Packages: Ensure that all necessary references and packages are installed and updated.
+5.	Update the Compiler and IDE: Keep your development environment up-to-date to avoid compatibility issues.
+By carefully analyzing the error messages and taking these steps, you can often identify and resolve the root cause of build failures.
+
+
+C# vs .net
+C# is programming language
+.net a framework for building apps for window
+-	Common language runtime
+-	Class library
+
+
+Running
+A window will open to run the code, no compilier needed
+ 
+
+
+
+Main method
+Similar to C
+
+namespace ConsoleApp1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+        }
+    }
+}
+
+Print
+   Console.WriteLine("Hello, World!");
+Need not use escape sequence like in C
+
+Commenting
+Same idea as java
+But for multiline comment, the ide will put extra dot for u
+
+Escape sequences
+ 
+Yes, C# shares a lot of syntactic similarities with C and Java. This is because C# was designed to be a modern, object-oriented language with a familiar syntax.
+Here are some key similarities between C#, C, and Java:
+•	Basic syntax: The use of curly braces {} to define code blocks, semicolons to terminate statements, and keywords like if, else, for, and while are common to all three languages.
+•	Data types: C#, C, and Java share similar basic data types like int, float, double, char, and bool.
+•	Operators: Arithmetic, comparison, and logical operators work similarly in all three languages.
+•	Control flow statements: The way control flow statements like if-else, switch-case, for, while, and do-while are used is quite similar.
+•	Object-oriented programming concepts: C# and Java are object-oriented languages, and they share concepts like classes, objects, inheritance, polymorphism, and encapsulation.
+However, C# also has some unique features that differentiate it from C and Java:
+•	Strong typing: C# is strongly typed, which means that variables must be declared with a specific data type.
+•	Garbage collection: C# has automatic garbage collection, which manages memory allocation and deallocation.
+•	LINQ (Language Integrated Query): C# provides a powerful query language for working with data.
+•	Asynchronous programming: C# supports asynchronous programming with keywords like async and await.
+By understanding the similarities and differences between C#, C, and Java, you can quickly learn C# if you have experience with either of the other two languages.
+
+Type casting n var
+using System; //In this example, the using System; directive allows us to use the Console class directly without specifying its full namespace.
+
+
+namespace ConsoleApp1 //Namespaces provide a way to organize code into logical units, preventing naming conflicts.
+{
+    internal class Program //the class itself
+    {
+        static void Main(string[] args) //main method like java or C
+        {
+            //how to comment
+            /*
+             * hi
+             * i am a multi line comment
+             * use the same idea as java
+             * but notice the IDE automatically does the extra * for you
+             */
+
+            Console.WriteLine("I LOVE CODING."); //print line
+            Console.WriteLine("I LOVE CODING."); // notice can print again unlike C //will set an enter AFTER the string
+
+            Console.Beep(); //make console do a beeping sound in case ur wondering
+
+            Console.Write("COMPILERS SUCK.");//this will print like C, without going to new line, above will do it
+            //NOTE FOR PRINTING ONLY USE DOUBLE QUOTES
+
+            //escape sequences
+            //just ask gemini, the syntax is similiar to C and java
+
+            Console.WriteLine('\a');//bell sound of OS //see more in notes
+
+            //variables ---------------------------------------------------------------------------------------------
+            // same as C and java
+            // but c# can do string
+
+            int E; //declaraton
+            E = 90; //initialization
+            int X = 30; //int var, does both of above
+
+            Console.Write(E);
+            Console.Write("i have a " + X); //how to print var with string, the slower method unlike pythons
+
+            double ddd = 3.34; //decimal number, theres float too
+            //bool will print as true or false
+
+
+            char p = 'K'; //a single character //single character only declare in single quote
+            string poop = "dfndnfwd"; //actual string //must use double quote //this  n the quote requirement is diff from C
+
+
+            //constants
+            //immutable variable which r known at compile time, do not change in the program
+
+            const double pi = 3.24; //add the const before declaring
+
+
+            //type casting ---------------------------------------------------------------------------------------
+            //convert data type, use for input
+
+            double AAA = 4134.1141;
+            int VVVV = Convert.ToInt32(AAA); //convert double to int, truncate decimal. create copy of captured var
+
+            Console.WriteLine(AAA.GetType()); //print that data type
+
+            int bvbv = 123;
+            double dick = Convert.ToDouble(bvbv) + 1212.1231; //convert int to double so u can add decimal
+
+            int e = 888;
+            string ff = Convert.ToString(e); //convert int to string
+
+            string g = "#";
+            char ffw = Convert.ToChar(g); //convert only 1 char in a string to char
+
+            string i = "true";
+            bool cool = Convert.ToBoolean(i); //convert string to bool
+
+
+
+            //Console.ReadKey(); //to not show the excess until u finish running the code 
+        }
+    }
+}
+
+Input
+  //user input
+  Console.WriteLine("name?? >>>>");
+  string input  = Console.ReadLine(); //string var equal this
+  Console.WriteLine(input);
+
+
+Math op
+// MATH OPS
+ int friends = 0;
+ friends += 4; //add 4
+ friends ++; //increment by 1
+ friends -= 1; //like python something like that
+ friends *= 2; //wtf ya thats how they multiply
+ friends = friends + 3; //like this also can but slower
+ friends /= 2; //how they divide
+
+ int f = 90;
+ int r = f % 4; //modulus
+
+math class
+//math class
+
+double x = 4;
+double a = Math.Pow(x, 9); //raise x to the power 9, here we use var for the first value
+double b = Math.Sqrt(566);//square root of value
+double c = Math.Abs(-8); //turn negative to positive
+double d = Math.Round(3.14); //rounds number
+double w = Math.Ceiling(7.6); //round up
+double i = Math.Floor(9.1); //round down
+double g = Math.Max(90, 2); //max between the numbers
+g = Math.Min(3, 4); //min between the number
+
+
+rng
+  // RNG
+  Random rng = new Random();
+  //the Random var type
+  // rng is the name of the var
+  // = such random number it will make
+
+  int r1 = rng.Next(1,7);//random whole integer
+  //first value first, second value exclusive
+
+  double r2 = rng.NextDouble(); //random double from 0-1
+
+string method
+//string methods
+string fullname = "dbfbfbka sdffbas 23432 sdf;&%$$#$";
+fullname = fullname.ToUpper();//all letter to cap. note that u need to restate the var
+fullname = fullname.ToLower();//to lower, maybe like python idk
+
+string phnumber = "2323 2354";
+phnumber = phnumber.Replace("2","6"); //change char, empty double quote would delete the char
+
+phnumber = phnumber.Insert(3,"%$%");// where first value is index n second is char
+
+Console.WriteLine(fullname.Length); //length of string, like lens in python
+
+string firstn = fullname.Substring(0,3);//first value is index of first string n second value is char after that.
+//take section from a string
+
+//THERE R MORE METHODS OUT THERE
+
+
+If statement
+
+            //if statement
+            int A = 3;
+            int B = 5;
+
+            //same logic acrooss the programming language im tired
+            //rmb flow of conditions
+
+            if(A == 1) //equivilant
+            {
+                Console.WriteLine("ass");      
+            }
+            else if (A == 0)
+            {
+                Console.WriteLine("ass");
+
+            }
+            else
+            {
+                Console.WriteLine("ass");
+            }
+
+            /*
+             * other kinds of comparison below
+             * >=
+             * >
+             * <
+             * != //not equal
+             */
+
+
+
+Switches
+  //switches
+  //efficient alternative to excessive else if statement
+  int date = 0;
+  switch (date) //check var in parameter
+  {
+      case 0: //if var is that
+          Console.WriteLine("its 0");
+          break; //breaking for stop the switch
+
+      case 1: //else if 
+          Console.WriteLine("its 1");
+          break;
+
+      default: //else
+          Console.WriteLine("ass");
+          break;
+
+  }
+
+Logical op
+//logical op
+/*uses bool
+ * AND >>> &&
+ * OR >>> ||
+ */
+
+bool A2 = true;
+bool B2 = false;
+
+if (A2 == true && B2 == true) //and
+{
+    A2 = false;
+}
+else if (A2 == false || B2 == false) //or
+{
+    Console.WriteLine("ASS");
+}
+
+
+While loop
+//while loop
+ string nameinput = Console.ReadLine();
+
+ while(nameinput == "") //this example show how to keep spamming input
+     //as usual beware of infinate loop
+ {
+     Console.WriteLine("name? >>> ");
+     nameinput = Console.ReadLine();
+
+ }
+
+For loop
+//for loop
+ for (int i2 = 0; i2 < 10; i2++)
+     /*
+      * first set i to 0, also declare
+      * second is the limit ,when to stop
+      * third is increment or decrement, after each iteration
+      */
+ {
+     //happens during each iteration
+     Console.WriteLine(i2);
+
+     Console.WriteLine("ASS");
+
+
+ }
+
+Nested loop
+//nested loop, loop inside another loop
+
+Console.WriteLine("how many rows >>> ");
+int row = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("how many columns >>> ");
+int column = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("symbol >>> ");
+String Symbol =Console.ReadLine();
+
+for (int i9 = 0; i9 < row; i9 ++) //for all rows
+{
+    for (int j =0; j< column; j ++) //for all colmns
+
+    {
+        Console.Write(Symbol);
+    }
+    Console.WriteLine();//to write new line in this example
+
+
+
+}
+Do while loop
+C# Do-While Loop
+A do-while loop in C# is a control flow statement that executes a block of code at least once, and then repeatedly executes the block as long as a specified condition1 remains true.
+Syntax:
+C#
+do {
+    // code to be executed
+} while (condition);
+How it works:
+1.	Initial execution: The code block inside the do block is executed at least once, regardless of the condition.
+2.	Condition check: After the first execution, the condition in the while part is evaluated.
+3.	Loop continuation: If the condition is true, the code block is executed again, and the process repeats.
+4.	Loop termination: If the condition becomes false, the loop terminates, and the program continues with the next statement.
+Example:
+C#
+int i = 1;
+do {
+    Console.WriteLine("Value of i: {0}", i);
+    i++;
+} while (i <= 5);
+This code will output:
+Value of i: 1
+Value of i: 2
+Value of i: 3
+Value of i: 4
+Value of i: 5
+Key Points:
+•	The do-while loop is guaranteed to execute at least once, unlike the while loop, which checks the condition before the first iteration.
+•	It's often used when you want to ensure that a block of code is executed at least once, regardless of the initial condition.
+•	Be careful to avoid infinite loops by ensuring that the condition eventually becomes false.
+Use Cases:
+•	Menu-driven programs: To repeatedly display a menu until the user chooses to exit.
+•	Input validation: To ensure that the user enters valid input before proceeding.
+•	Game loops: To continuously update the game state and render the graphics.
+By understanding the do-while loop, you can effectively control the flow of your C# programs and create more dynamic and interactive applications.
+
+
+
+Arrays
+
+            //arrray, var but can store multiple values
+            String[] cars = { "BMW" , "honda", "stingray"};
+            Console.WriteLine(cars[0]); //print element according to index
+            Console.WriteLine(cars[1]);
+            Console.WriteLine(cars[2]);
+
+            cars[0] = "tesla"; //edit item in array
+
+            //how to print everything
+            for (int i = 0;i < cars.Length;i ++)
+            {
+                Console.WriteLine(cars[i]);
+            }
+
+            String[] cars2 = new string[90];//make string with length
+            //declare this at the start then append with index
+For each loop
+
+            // for each loop, less flexible than standard for loop
+            //standard for loop can control the iteration
+            foreach(string i in cars)
+            {
+                Console.WriteLine(cars);
+            }
+
+Method
+  //method
+  // custom function
+  // does not need the order like python
+        
+  static void calling() //same as java's public static void
+  {
+      Console.WriteLine("YOU HAVE PASSED THE TEST.");
+      insult("wei", 24); //how to send parameter to function
+  }
+
+  //parameter
+  static void insult(String name, int age) //declare var in para intake, have order
+  {
+            
+      Console.WriteLine(name +",  u r a " + age + " year old loser");
+  }
+
+
+Return
+//return keyword
+static double multiply(double x, double y)// must change void to the returning value, void means no return
+{
+    //double z = x * y;
+
+    //return z; //print result
+    return x * y; //can simplify
+
+
+}
+
+
+Params keyword
+//params keyword
+ static double checkout(params double[] prices) //using single dimensional array
+ {
+     double total = 0;
+     foreach (double price in prices)
+     {
+         total += price;
+     }
+
+     return total;
+ }
+
+Exception handling
+//exception
+/*
+ * try = try some dangerous code
+ * catch = catch n handles error
+ * finally = always execute regardless of error or not
+ */
+static void exceptionhandling()
+{
+    try //try these
+    {
+        Console.WriteLine("first number >>> ");
+        double x = Convert.ToDouble(Console.ReadLine());
+
+        Console.WriteLine("second number >>> ");
+        double y = Convert.ToDouble(Console.ReadLine());
+
+        double result = x / y;
+        Console.WriteLine(result);
+    }
+    catch (FormatException e) //where the e variable holds the result, this checks for format exception only, if error occur
+    {
+        Console.WriteLine("error occurred");
+    }
+
+    //divide by 0 error
+    try 
+    {
+        Console.WriteLine("first number >>> ");
+        int x = Convert.ToInt32(Console.ReadLine());
+
+        Console.WriteLine("second number >>> ");
+        int y = Convert.ToInt32(Console.ReadLine());
+
+        double result = x / y;
+        Console.WriteLine(result);
+    }
+
+
+
+    catch(DivideByZeroException e) // for division by 0 error for int
+    {
+        Console.WriteLine("divdide by 0 error");
+    }
+    // dont use a catch everything as it has poor practice, let user know what went wrong, at most use it last for errors you don't know
+
+    //finally, always execute
+    finally
+    {
+        //use to close open files or reset
+        Console.WriteLine("thanks for visiting");
+    }
+
+Conditional operator
+  double expensive = 87;
+  //conditional operator, used in assignment if condition is true or false
+  Console.WriteLine((expensive >90) ? "too expensive" : "affordable"); 
+  /*
+   * can fit like above
+   * var condition followed by question mark
+   * then the 2 outcomes for true then false
+   * bool only
+   */
+
+String interpolation
+
+            //string interpolation
+            //insert var into string literal
+
+            String firstname = "bro";
+            String lastname = "code";
+            int age = 21;
+
+            Console.WriteLine($"hello {firstname} {lastname}. you are {age} years old");
+            // like formatted string in python, their f is our $
+Multi dimensional array
+  //multi dimensional array
+  String[,] collection = { { "twist cube", "fisher twist", "void star wheel" }, //row 0
+                           { "gear cube", "ghost cube", "golden cube" }, //row 1
+                           { "tuttminx", "void tuttmin", "VTI" } //row 2
+                          };
+
+  collection[0, 3] = "namless cube"; //row then column in the index, how to edit an item
+
+classes
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+   
+    
+            //classes
+            // for OOP
+
+    //  in another script:
+           // messages.hello();
+
+    public static class messages //add static to make it usable by other scripts, the public also
+    {
+        public static void hello()
+        {
+            Console.WriteLine("hello again");
+        }
+
+        public static void waiting()
+        {
+            Console.WriteLine("i am waiting");
+
+
+        }
+
+        public static void passed()
+        {
+            Console.WriteLine("YOU HAVE PASSEED THE TEST.");
+        }
+    }
+}
+
+Objects
+
+        class cube
+        {
+            public string name; //so their accessible from another class, the public keyword
+            public double cost;
+
+            public void scramble()
+            {
+                Console.WriteLine(name + " is scrambled");
+            }
+
+            public void reset()
+            {
+                Console.WriteLine(name + " is reset");
+            }
+        }
+        
+        static void Main(string[] args) //main method like java or C
+
+
+        {
+
+
+            //objects
+            cube unit89 = new cube(); //creating an object. class name, instance name = new class
+            unit89.name = "rubik";
+            unit89.cost = 455;
+            unit89.scramble();
+
+            cube unit90 = new cube();  //creating another object 
+            unit90.name = "castogear";
+            unit90.cost = 3412;
+
+constructor
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class3
+    {
+
+        person person2 = new person("wong", 19);//creating object by passing argument
+
+    }
+
+    //constructors
+    /*
+     * special method in a class
+     * same name as class name
+     * assign argument to fields when creating object
+     */
+
+    class person
+    {
+        //passing values as arguments
+        
+        
+        public String name;
+        public int age;
+        
+
+        public person (String name, int age)
+        {
+            this.name = name; //like the self initializer in python
+            this.age = age;
+  
+        }
+    } 
+
+}
+
+
+
+Static modifier
+    /*
+     * STATIC MODIFIER
+     * modifier to declare a static member
+     * which belong to the class itself
+     * rather than any specific object
+     */     
+        
+    public static int group_size; //still need to state public to use outside
+    //now that the above is static, it belongs to the class and not different among objects
+    // class owns the variable
+
+    public static void checklist() //the function exclusive to the class and objects cannot call it
+    {
+        Console.WriteLine(person.group_size);    //to print the var, write like this
+
+
+    }
+        
+
+
+
+Overloaded constructors
+/* overloaded constructors
+      * technique to create multiple constructors
+      * with different set of parameters
+      * name + parameter = signature
+      */
+
+ class food
+ {
+     String culture;
+     String type;
+     int cost;
+     Boolean heaty;
+
+
+     public food(String culture, String type, int cost, Boolean heaty) //self initializer
+     {
+         this.culture = culture;
+         this.type = type;
+         this.cost = cost;
+         this.heaty = heaty;
+     }
+
+     public food(String culture, String type,  Boolean heaty) //self initializer but with different parameters
+     {
+         this.culture = culture;
+         this.type = type;
+         this.heaty = heaty;
+
+         //in this initalizer we remove one of the var
+         //now you can create object with varying fields
+     }
+
+
+
+
+
+
+
+
+
+
+
+
+ }//end of food class
+
+
+Inheritance
+/* inheritance
+ * 1 or more child classes receiving feilds or methods
+ *  from a common parent
+ */
+
+class smartphone
+{
+    public String IOS;
+
+    public void SOLD()
+    {
+        Console.WriteLine("its the damn phone!!");
+        //so this public void method can be used by all classes under this class
+    }
+}
+
+class iphone : smartphone //how to write where child : parent
+{
+    public int cost;
+
+    //so this class is a child of a parent
+}
+
+
+
+Abstract classes
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class2
+    {
+
+
+        static void Main(string[] args)
+        {
+            // abstract classes - modifer that indicates missing component or incomplete implementation ==============================================================
+
+            trainzzz toh_teh_zi_kai_ang_zi_gao = new nozomi();
+            //this is a normal class made from a child that is under a parent class thus it would have the x and y instant variables
+
+            trainzzz boh_beh_zhao_boh_lum_pah = new trainzzz();
+            //but this is the parent class itself , not a child n would not have the x and y variables
+            //we need to prevent ppl from using this
+
+        }
+
+        abstract class trainzzz //parent class
+        //so we put abstract before the class to prevent it from happening which is why the above is in red
+        //abstract modifier to say that class is not usable to call directly
+        {            
+
+            public int speed = 8000;
+
+            public void CHOOCHOOOOOOOOOO()
+            {
+                Console.WriteLine("CHOOOOOOOOOOO CHOOOOO");
+            }
+        }
+
+        class nozomi : trainzzz //child class
+        {
+            int x;
+            int y;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    }//end of internal class class2
+} //end of namespace
+Array of object
+          //array of objects ====================================================
+
+
+          girl[] group = new girl[3]; //create the array
+          girl waifu = new girl("wong", 18); //create instant
+          group[0] = waifu; //assign instant to array
+          //above is a slower way of assigning
+
+          //the faster assigning
+          girl[] group2 =
+          {
+              new girl ("rachel", 20),
+              new girl ("kailin", 18),
+              new girl ("manwen", 26)
+          };
+
+
+
+          Console.WriteLine(group[0].name); //it cannot print the instant itself , it will say the data type so print the var instead with a dot
+
+
+
+
+      }
+
+
+      class girl // a class for this example
+      {
+          public String name;
+          public int age;
+          public girl(string name, int age) //initializer
+          {
+              this.name = name;
+              this.age = age;
+          }   
+      }
+
+
+Object as argument
+//object as argument ===================================================================
+changeage(waifu, 24); //calling that function to edit a var
+public static void changeage(girl changinginstant, int newage)
+/*
+ * above is a:
+ * public static void
+ * name of function
+ * in the parameters,
+ * class followed by
+ * naming convention of var we pick
+ * then var type
+ * then naming convention of changed var
+ */
+{
+    changinginstant.age = newage;
+}
+
+Method overriding
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class4
+    {
+        static void Main(string[] args)
+        {
+            // method overriding
+            /*
+             * provides a new version of a method inherited from a parent class
+             * inherited method must be: abstract, virtual, or already overriden
+             * used with tostring(), poly morphism
+             */
+
+
+
+            hercules blue_hercules_ongkoto = new hercules();
+            caucasus caucasus_TR = new caucasus();
+
+
+            blue_hercules_ongkoto.scanned();
+            caucasus_TR.scanned();
+
+
+
+
+
+
+
+
+
+        }
+
+        class mushi
+        {
+            public virtual void scanned()//add virtual so it can be overridden, abstract can also use but must abstract the whole class
+
+            {
+                Console.WriteLine("you scanned ur beetle card");
+            }
+        }
+
+        class hercules : mushi
+        {
+            public override void scanned() //overrides the method with the same name
+            {
+                Console.WriteLine("ITS A FUCKING GOLD CARD!!!!!!!");
+            }
+        }
+
+        class caucasus : mushi
+        {
+            public override void scanned() //overrides the method with the same name
+            {
+                Console.WriteLine("ITS A FUCKING SILVER CARD!!!!!!!");
+            }
+        }
+    
+            
+    }
+
+
+
+
+
+    }//end of internal class
+}//end of namespace
+
+
+Tostring method
+  class girl
+  {
+      public String name;
+      public int age;
+      public string race;
+      public bool engaged;
+      public girl(string name, int age, string race, bool engaged) //initializer
+      {
+          this.name = name;
+          this.age = age;
+          this.race = race;   
+          this.engaged = engaged; 
+      }
+
+      public override string ToString() //will override the usual method
+      {
+
+          return base.ToString(); //auto generate
+          //instead of returning that, can return a string u can make
+      }
+
+  }
+
+
+            //tostring() ==============================================================================
+            // converting an object to its string representation so can display
+
+
+            girl waifu = new girl("wong", 24, "cantonese", true);
+
+
+
+
+            Console.WriteLine(waifu.ToString());
+            //if u had done the below work need not call tostring
+
+
+Polymorphism
+//polymorphism====================================================
+//object can be more than one type
+
+
+hercules lum_pah_beetle  = new hercules();  
+caucasus cockcasus = new caucasus();
+
+mushi[] mushis = { lum_pah_beetle, cockcasus };// use the parent class since their all under it
+foreach( mushi mushi in mushis )
+{
+    mushi.scanned();// this call the parent class's function
+}
+
+
+Interfaces
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1 //namespace is the folder holding all these scripts
+{
+    internal class Class5 //the script itself
+    {
+        static void Main(string[] args)
+        {
+            /*
+             * interfaces =============================================================================
+             * defines a contract that all the classes inheriting from should follow
+             * an interface declares what a class should have
+             * an inheriting class defines how it should do it
+             * more security, multiple inheritance, plug in yo ass n play
+             * 
+             */
+
+
+            rabbit big_chongus = new rabbit(); //create object
+            big_chongus.flee(); //object can use those functions
+
+
+            bird cock = new bird();
+            cock.hunt();
+
+
+
+
+        }
+        interface Iprey //they want interfaces to start name with capital I
+        {
+            void flee(); //call function here
+        }
+
+        interface Ipredator
+        {
+            void hunt();
+        }
+
+
+        class rabbit : Iprey //so class is a kinda child of the interface
+        {
+            public void flee() //will happen when interface function is called
+            {
+                Console.WriteLine("the rabbit is a pussy");
+            }
+
+        }
+
+        class bird :Ipredator
+        {
+          public void hunt() //function can be unique to subclass
+            {
+                Console.WriteLine("i will eat ur mom");
+            }
+
+        }
+
+        class fish :Ipredator, Iprey //good thing about interface is that child can have multiple 'parent'
+            // so this class has the functions of those interfaces
+        {
+
+
+            public void hunt()
+            {
+                Console.WriteLine("i will eat ur mom n her pussy");
+            }
+            public void flee() 
+            {
+                Console.WriteLine("limpeh bo lum pah");
+            }
+
+
+
+
+        }
+
+
+
+    }// end of internal class
+
+} //end of namespace
+
+Lists
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class6
+    {
+
+        static void Main(string[] args)
+        {
+            // list ============================================
+            /*
+             * data structure that represents  a list of objects that can be accessed by index
+             * similiar to array but can change size
+             * using system.collects.generic;
+             */
+
+
+            List<string> food = new List<string>(); //declare a list
+
+            //add items to list
+            food.Add("chicken rice"); //with a . the var will be able to use those list methods
+            food.Add("mushrooms");
+            food.Add("dicks");
+            food.Add("mushroom soup");
+            food.Add("chicken rice");
+
+            //can access index
+            Console.WriteLine(food[0]); 
+
+            //remove method
+            food.Remove("dicks");
+
+            //insert method
+            food.Insert(1, "pussy");// index followed by item
+
+            //count properties
+            Console.WriteLine( food.Count);
+
+            //find index of item
+            Console.WriteLine(food.IndexOf("chicken rice"));
+
+            //find index of item in case theres duplicates
+            Console.WriteLine(food.LastIndexOf("chicken rice"));
+
+            //see if list contains that item, return boolean
+            Console.WriteLine(food.Contains("cum"));
+
+            //sort alphabetically
+            food.Sort();
+
+            //sort in reverse
+            food.Reverse(); 
+
+            //clear list
+            food.Clear();   
+
+            //convert list to array
+            string[] foodarray = food.ToArray();
+        }
+
+    }
+}
+//they take more memory
+
+
+List of object
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Net.Http.Headers;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class7
+    {
+
+
+        static void Main(string[] args)
+        {
+            // list of objects ==============================================
+
+            List<player> ppl_fighting = new List<player>();
+            //list var type, class, name of list, equals to itself?
+
+            player player1 = new player("bitch");
+            player player2 = new player("mom");
+            player player3 = new player("dog");
+            player player4 = new player("cocks");
+            player player5 = new player("yolo");
+
+
+            ppl_fighting.Add(player1); //adding object to a list
+            ppl_fighting.Add(player2);
+
+            // can initialize when adding to the list
+            ppl_fighting.Add(new player("nameless cumslut??!!"));
+
+        }
+
+
+        class player
+        {
+            public string username;
+            public player(string username)
+            {
+                this.username = username;   
+            }
+
+            public override string ToString()
+            {
+                return username;    
+            }
+        }
+
+    }
+}
+
+
+Getters and setters
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class8
+    {
+        static void Main(string[] args)
+        {
+            /* getters and setters ===============================================================================
+             * add security to fields by encapsulation
+             * their accessors found within properties
+             * 
+             * properties - combine aspects of both fields n methods (share name with a field)
+             * get accessor - used to return the property value
+             * set accessor - used to assign a new value
+             * value keyword - defines the value being assigned by the set parameter
+             * 
+             * 
+             * 
+             */
+
+
+        }
+
+    }
+
+
+    class car
+    {
+        private int speed;
+        //this is still risk to hacking
+        public car(int speed)
+        {
+            Speed = speed;
+        }
+
+        public int Speed
+        {
+            get
+            { 
+                return speed; //to get a var that is private
+            }
+            set //when this is called, it would go through this
+            {
+               if(value > 400)
+               {
+                    speed = 400;
+               }
+                else
+                {
+                    speed=value;
+                }
+            }
+                
+                
+        }
+    }
+}
+
+
+Auto implemented property
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Channels;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class9
+    {
+        static void Main(string[] args)
+        {
+            //auto implemented properties
+            /*
+             * shortcut when no additional logic is required in the property
+             * you do not have to define a field for a property
+             * you only have to write get; and set; inside the property
+             */
+
+        
+
+            shoes slipperman = new shoes("dick man");
+            Console.WriteLine(slipperman.Brand);
+        
+        }
+        class shoes
+        {
+            string brand;
+            public string Brand //the auto implementing property
+            {
+                get;
+                set;
+            }
+            public shoes(string brand)
+            {
+                this.Brand = brand; 
+            }
+
+        }
+
+        
+
+
+
+
+
+    }
+}
+
+
+Enums 		//	48/50 !!!!!!!
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class10 //this is THE FUCKING script
+    {
+
+        static void Main(string[] args)
+        {
+            //enums
+            /*
+             * special class tht contains a set of named integer constants
+             * use when u have value that u know will not change
+             * to get integer value from item, must convert to int
+             * 
+             * 
+             */
+
+            Console.WriteLine(planets.earth); //how to return name, not the integer
+
+            //getting their integer
+            Console.WriteLine(planets.locker + "is plannet number " + (int)planets.locker);
+            //convert to int
+        }
+
+    }
+
+
+    enum planets // this is OUTSIDE the script
+    {
+        cast, assholes, earth, meow, doggy, locker
+        //all the above have an integer based on their order
+    }
+
+    enum people // how to list items with their number order
+    {
+        josh =1,
+        abe = 2,
+        mom = 3,
+        dad = 5,
+        lol = 4,
+        wong = 6
+    }
+
+    enum people_dicklength //integer pairs, will follow based on the order  AND item if specified
+    {
+        josh = 40,
+        abe = 23,
+        mom = 313,
+        dad = 50,
+        lol = 40,
+        wong = 1
+    }
+
+}
+
+Generics
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    internal class Class11
+    {
+        static void Main(string[] args)
+        {
+            // generics
+            /*
+             * not specific to a particular data type
+             * add <T> to : classes, methds, fields
+             * the T in the angle breacket is  the name of the generic variable
+             * allow for code reusability for different data types
+             */
+
+            int[] intarray = { 1, 2, 3, 4, 5, 6, 7, 8 };
+            double[] doublearray = { 3.3, 4.3, 423.2343, 22.4 };
+            string[] strarray = { "dqf", "32er23r23r", "*^&%$^%**" };
+
+            // now my below function can be used on ALL the above instead of their specific data type
+
+
+        }
+        public static void displayeleemtn <Thing> (Thing[] array) //where the T in the angle bracket is the var name
+        {
+            foreach(Thing item in array)
+            {
+                Console.Write(item + " ");
+            }
+        }
+
+        
+    }
+}
+
+Multithreading
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+using System.Threading; //import this
+
+namespace ConsoleApp1
+{
+    internal class Class12
+    {
+        static void Main(string[] args)
+        {
+            //threads
+            /*
+             * an execution path of a program
+             * we can use multiple threads to perform
+             * different tasks of our program at the same time
+             * current thread running is main thread
+             * using system.threading;
+             */
+
+
+
+
+            Thread mainthread = Thread.CurrentThread;
+            mainthread.Name = "Tester 1";
+            Console.WriteLine(mainthread.Name);
+            countdown();
+            countup();
+            Console.WriteLine(mainthread.Name+ " is complete");
+            //but the above is in one thread
+
+
+            //i will show u my dick n how to call multiple threads AT THE SAME TIME
+            Thread thread1 = new Thread(countdown);
+            Thread thread2 = new Thread(countup );
+            //invoking the threads
+            thread1.Start();
+            thread2.Start();    
+            //these will fucking RUN at the same time
+
+
+
+        }
+
+        public static void countdown()
+        {
+            for (int i = 10; i>=0; i--)
+            {
+                Console.WriteLine("timer number 1 "+i+" seconds");
+                Thread.Sleep(1000);
+            }
+            Console.WriteLine("timer number 1 complete");
+        }
+        public static void countup()
+        {
+            for (int i = 0; i <= 10; i++)
+            {
+                Console.WriteLine("timer number 2 " + i + " seconds");
+                Thread.Sleep(1000);
+            }
+            Console.WriteLine("timer number 2 complete");
+        }
+
+    }
+}
+

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="INFT2051.deleteDay"
+             >
+    <VerticalStackLayout>
+
+
+
+        <Button 
+    Text="CANCEL"
+    Clicked="backButton"
+             HorizontalOptions="Start"
+        BackgroundColor="Red"
+                        TextColor="White"
+/>
+
+
+        <Label 
+     Text="Select date:"
+                Style="{StaticResource inputLabel}"
+/>
+
+
+        <!--dropdown of list of dates -->
+        <Picker 
+  SelectedItem="{Binding userSpecifiedDate}"
+     ItemsSource="{Binding outsourcedData.blackCalandar}"
+     ItemDisplayBinding="{Binding date, StringFormat='{0:d}'}"
+ />
+
+
+
+        <Button 
+  Text="Change date"
+  Clicked="changeDate"
+  HorizontalOptions="Center"
+            Margin="5"
+                        TextColor="White"
+
+            BackgroundColor="Green"/>
+
+
+        <Button 
+        Text="DELETE DAY"
+        Clicked="removeDay"
+        HorizontalOptions="Center"
+                        TextColor="White"
+
+            BackgroundColor="Red"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,88 @@
+// this is ur notes to understand the maui.net framework, xaml n more
+	refer to ur own notes for C#
+
+setup;
+	download vs 2026 with maui extension
+	create new project > maui app
+	IF U SEE NOTHING WHEN OPENING FOLDER, CLICK VIEW > SOLUTION EXPLORER > FILES
+
+040226
+	u currently have sample code inside, clean it up
+
+-----------------------------------------------------------------------
+
+folder structure;
+	dependencies - how t i supports the 4 platforms below
+	properties - describes project. launch setting.json
+	platform
+	resources
+	misc, see on the right, solution explorer
+	these r all folders 
+
+	NOTE THAT THE CS IS UNDER THE XAML FILE, THEY COME I PAIRS
+
+code written in maui is translated to 4 platforms;
+	android, ios, windows, macbook
+	this feature provided by .net 10 including libraries
+	the libaries is all the dependencies
+
+propoerties - that launch settings .json
+	project setting can also change at properties
+
+platform - has built code for each os. dont touch the code there
+	will touch the resources folder n app xaml n mauiprogram.cs
+
+----------------------------------------------------------------------
+
+resources - media assets for the app
+	the app icon in here
+	its the appicon.svg
+
+fonts;
+	got font for word 
+	ttf format
+
+raw;
+	text assets
+
+splash;
+	for splash screen	
+
+styles;
+	the css.  the code for color of text n other things
+	colors.xaml
+	styles.xaml - different ui types
+
+	xaml - extensible application markup language. is a markup langauge like html
+	xaml file comes with cs file
+	xaml - ui
+	cs - behaviour
+
+
+pages;
+	has the pages to start
+	appshell.xaml has the code to state the global app description n which page will start
+
+
+
+the cs n xaml files themselves behave lik folders
+
+
+==================================================================
+
+-	The xaml will come with the c# [.xaml.cs]
+-	The appshell pair don’t need touch
+-	App.xaml has the links to the style n color, but don’t touch its cs file
+-	Don’t touch mauiprogram.cs
+-	The default page is mainpage.xaml, it comes with its .cs
+
+resources>styles
+	colors.xaml - predefined references for the colors
+	styles.xaml - lik the css for the elements
+	above has the style n colors the app will use
+	for styles, make a clone n edit that.
+
+
+for images, png or svg only. 
+svg is vector graphic. .net compiler will transform it to png
+png is pixel graphic

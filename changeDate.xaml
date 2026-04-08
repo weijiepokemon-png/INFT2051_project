@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="INFT2051.changeDate"
+             >
+    <VerticalStackLayout>
+
+        <Button 
+Text="CANCEL"
+Clicked="backButton"
+HorizontalOptions="Start" 
+                    TextColor="White"
+            BackgroundColor="Red"/>
+
+
+
+        <Label 
+Text="Change date:"
+            Style="{StaticResource inputLabel}"
+ />
+
+
+
+        <DatePicker 
+    Format="d"
+    Date="{Binding newDateInput, Mode=TwoWay}"
+   />
+
+
+
+        <Button 
+    Text="OK"
+    Clicked="changed"
+    HorizontalOptions="Center"
+            BackgroundColor="Green"
+                        TextColor="White"
+/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </VerticalStackLayout>
+</ContentPage>

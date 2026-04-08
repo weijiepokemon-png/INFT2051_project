@@ -1,0 +1,71 @@
+//assignment 1.1 - check in scrum, app pitch, reflection
+
+app pitch
+- name
+description
+market research
+external tech
+anticipated challenges
+
+wireframing
+- mockup
+
+reflection
+- 300 word
+screenshot of ui development, planning
+reflect instead of say the things completed
+submit to canvas
+
+
+scrum
+- during lab
+
+github
+- to githubclassroom
+
+
+CURRENT IDEA; ==================================
+timetable app
+user can put the time n activity
+//focus on front end, no database server
+timetable was inspired by millitary RO
+
+native feature;
+notification -> notify user to prepare for activity
+storage -> save the data into device
+
+
+theme, aestatics;
+black marble
+discipline, professional, productivity. a serious theme is the unique selling point
+for students, ppl who want to be productive
+simple minimalist
+minimal colors, focus on dark theme, black bg with white text
+
+app icon;
+- take inspiration from ur profile pic
+- but add some element that look like a timetable
+
+name;
+black marble [original]
+marble [short, better]
+time
+hour
+
+//extras;
+would be nice if u can set revelie time n the app will do the alarm for u instead of using the clock app
+
+interesting if u could set study times, n app can do a focus mode [with motivational quotes]. 
+
+then the app can tell u how much productivity study u did AND if u got distracted or didnt do. logging ur productivity
+
+FOR NOW THE TIMING U CAN SET IN THE APP IS FIXED BY THE HOUR
+
+
+
+
+
+backup idea; =========================
+collection index app
+an app that help u document ur items in ur collection [of any hobby]
+
