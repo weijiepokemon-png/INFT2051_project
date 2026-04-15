@@ -51,7 +51,14 @@
 
 
 
-
+<!-- feedback that cannot kill last day-->
+        <Label
+            IsVisible="False"
+            x:Name="feedbackKillingDay"
+            Text="Cannot remove the last day. Edit it instead."
+            HorizontalTextAlignment="Center"
+            
+            />
 
 
 

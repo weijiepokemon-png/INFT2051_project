@@ -4,20 +4,41 @@
              x:Class="INFT2051.focus"
              >
     <VerticalStackLayout>
+
         <Label 
-            Text="FOCUS MODE" 
+    Text="Rotate to portrait to return to timetable." 
+    HorizontalTextAlignment="Start"
+    VerticalTextAlignment="Center"
+    FontSize="15"
+   
+    />
+
+       
+   
+        <Label 
+            Text="FOCUS." 
+            HorizontalTextAlignment="Center"
+            VerticalTextAlignment="Center"
+            FontSize="85"
+            FontAttributes="Bold"
+            Margin="0,70,0,0"           
             />
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-    </VerticalStackLayout>
+
+    <Label 
+      Text="Do your work, don't touch your phone." 
+      HorizontalTextAlignment="Center"
+      VerticalTextAlignment="Center"
+      FontSize="20"
+                 Margin="0,0,0,0"           
+
+      />
+
+
+
+</VerticalStackLayout>
+
+
+
+
+
 </ContentPage>

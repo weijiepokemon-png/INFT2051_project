@@ -160,7 +160,27 @@ public class MVVM : INotifyPropertyChanged
         // make file n connect it
         fileName = "SAVED_DATA.json";
         filePath = Path.Combine(FileSystem.AppDataDirectory, fileName);
+        //maybe have a if statement to prevent the app starting with no date object
+        if (!File.Exists(filePath))
+        {
+            Debug.WriteLine("no file existed. dropped a new day");
 
+            outsourcedData.addDay(DateTime.Now, DateTime.Now.TimeOfDay, "nil");
+
+            //if no json file, dies here,file not found excetion
+            SaveProfileAsync(outsourcedData); //write inside first
+            outsourcedData = LoadProfileAsync(); // then load
+
+
+        }
+        else
+        {
+            //load data from json into the mvvm
+            outsourcedData = LoadProfileAsync();
+            Debug.WriteLine($"found a file at: {filePath}");
+            Debug.WriteLine(" file existed, loading data....");
+
+        }
     }
 
 

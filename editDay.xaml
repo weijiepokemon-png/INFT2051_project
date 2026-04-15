@@ -69,6 +69,14 @@ BackgroundColor="Red"
 
 
 
+        <!-- feedback that cannot kill last event-->
+        <Label
+            IsVisible="False"
+            x:Name="feedbackKillingEvent"
+            Text="Cannot remove the last Event. Edit it instead."
+            HorizontalTextAlignment="Center"
+            
+            />
 
 
 

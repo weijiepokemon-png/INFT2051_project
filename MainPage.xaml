@@ -9,48 +9,70 @@
 
 	<ScrollView>
 	<VerticalStackLayout>
+           
+         
         
-        <!-- this top part is fucking messy, plz rearrange-->
-            <Label
-                Text="rotate to landscape to toggle focus mode!"
-                
-                />
-
-            <Button
-			Text="PREFERENCES"
+ <Grid RowDefinitions="*,*,*" ColumnDefinitions="*,*" Margin="30,0,30,0">
+                  
+     <Label Grid.Row="0" Grid.Column="0"
+                Text="Rotate to landscape to toggle focus mode!"
+                FontSize="14"
+            VerticalTextAlignment="Center"
+            HorizontalTextAlignment="Center"
+             />
+        
+          <Button 
+			Text="⚙️" Grid.Row="0" Grid.Column="1"
 				Clicked="preferences"
 				HorizontalOptions="Center"
+              FontSize="50"
+              BackgroundColor="Transparent"
 			/>
-
-
-		<Button
+     
+                <Button Grid.Row="1"
+                        Grid.Column="0"
 			x:Name="addDayButton"
 			Text="ADD DAY"
 			Clicked="makeNewDay"
 			HorizontalOptions="Center"
 			/>
 
-
-		<Button
-	Text="edit day"
+                <Button Grid.Row="1"
+                        Grid.Column="1"
+	Text="EDIT DAY"
 	Clicked="kill_day"
 	HorizontalOptions="Center"
 	/>
-		
-		
-			<Button
+
+
+
+                <Button Grid.Row="2"
+                        Grid.Column="0"
 	Text="ADD EVENT"
 	Clicked="makeNewEvent"
 	HorizontalOptions="Center"
 	/>
-		
-		
-		<Button
-	Text="edit event"
+
+
+                <Button Grid.Row="2"
+                        Grid.Column="1"
+	Text="EDIT EVENT"
 	Clicked="edit_day"
 	HorizontalOptions="Center"
 	/>
 
+     
+            </Grid>
+          
+
+
+		
+
+
+		
+		
+		
+	
 
 		<!-- the collection view, for the black calandar collection ==========================================-->
 		<CollectionView ItemsSource="{Binding outsourcedData.blackCalandar }"

@@ -27,20 +27,7 @@ public partial class MainPage : ContentPage
       
         this.BindingContext = myDataHub; //for the binding context, its only 1 slot. but the slot has access to everything here anyway
 
-        //maybe have a if statement to prevent the app starting with no date object
-        if (!File.Exists(myDataHub. filePath))
-        {
-           myDataHub .outsourcedData.addDay(DateTime.Now , DateTime.Now.TimeOfDay, "nil");
-            Debug.WriteLine("no file existed. dropped a new day");
-
-        }
-        else
-        {
-     //load data from json into the mvvm
-            myDataHub.outsourcedData = myDataHub.LoadProfileAsync();
-            Debug.WriteLine(" file existed, loading data....");
-
-        }
+     
 
         //check json for theme, load accordingly. load theme here
         if (myDataHub.outsourcedData.darkTheme)

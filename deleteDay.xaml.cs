@@ -1,3 +1,5 @@
+using System.Diagnostics;
+
 namespace INFT2051;
 
 public partial class deleteDay : ContentPage
@@ -24,14 +26,30 @@ public partial class deleteDay : ContentPage
 
     private void removeDay(object? sender, EventArgs e)
     {
-        //use remove method to remove object from collection list, other items will shift accordingly
-        specificDate = thisModel.userSpecifiedDate;
+        //use an if else to check if amount of days is 1. prevent the deletion if only 1 day
+
+        if(thisModel.outsourcedData.blackCalandar.Count <= 1)
+        {
+            //if not enough , dont do it
+            Debug.WriteLine("there is 1 or less day in calandar, deletion rejected");
+            feedbackKillingDay.IsVisible = true;
+        }
+        else
+        {
+            // there is at least 1
+            Debug.WriteLine("more than 1 day in calandar, removing day");
+
+
+            //use remove method to remove object from collection list, other items will shift accordingly
+            specificDate = thisModel.userSpecifiedDate;
         thisModel.outsourcedData.blackCalandar.Remove(specificDate);
 
 
         thisModel.SaveProfileAsync(thisModel.outsourcedData);
 
         Navigation.PopAsync();
+        }
+
     }
 
 

@@ -1,3 +1,5 @@
+using System.Diagnostics;
+
 namespace INFT2051;
 
 public partial class editDay : ContentPage
@@ -43,11 +45,24 @@ public partial class editDay : ContentPage
 
     private void killEvent(object? sender, EventArgs e)
     {
-        specificEvent = thisModel.userSpecifiedEvent;
+        //just like kill day code, check if amount in list is less than 1.
+        if (thisModel.userSpecifiedDate.blackTimetable.Count <=1)
+        {
+            Debug.WriteLine("rejected killing event");
+            feedbackKillingEvent.IsVisible = true;
+        }
+        else
+        {
+            Debug.WriteLine("accepted killing event");
+ specificEvent = thisModel.userSpecifiedEvent;
         thisModel.userSpecifiedDate.blackTimetable.Remove(specificEvent);
         thisModel.SaveProfileAsync(thisModel.outsourcedData);
 
         Navigation.PopAsync();
+        }
+
+
+       
 
     }
 
