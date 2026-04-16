@@ -13,10 +13,9 @@ namespace INFT2051;
 
 public class BlackCalandar{
 
-    //new c# style observable collection
-    [JsonPropertyName("JSON-calandar")]
+    [JsonPropertyName("JSON-calandar")] // these are the json property names
+    public ObservableCollection<BlackDay> blackCalandar { get; set; } = new ObservableCollection<BlackDay>();   //new c# style observable collection
 
-    public ObservableCollection<BlackDay> blackCalandar { get; set; } = new ObservableCollection<BlackDay>();
     public BlackCalandar() { } //for the sake json
 
     [JsonPropertyName("JSON-theme")]
@@ -28,25 +27,13 @@ public class BlackCalandar{
     {
         //when adding day, use the parameter to give constructor
         blackCalandar.Add(new BlackDay(newDate, firstActivityTime, firstActivityName));
-
     }
 
-    
-
+    // add event
     public void AddEvent(BlackDay specificDate, TimeSpan time, string name)
     {
-
-        BlackDay theDate = specificDate;
-        theDate.newEvent(time,name);
-
-
-
-
+        BlackDay theDate = specificDate; // have a var to hold the date object
+        theDate.newEvent(time,name); // call that object's method
     }
    
-
-
-
-
-
 }//end of class

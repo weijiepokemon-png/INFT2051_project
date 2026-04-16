@@ -1,58 +1,38 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="INFT2051.editDetails"
-             >
-    <VerticalStackLayout>
-
-
+             x:Class="INFT2051.editDetails">
+    
+    <VerticalStackLayout Margin="25">
 
         <Button 
-    Text="CANCEL"
-    Clicked="backButton"
-    HorizontalOptions="Start"
-           BackgroundColor="Red"            TextColor="White"
-/>
-
-
-
+        Text="CANCEL"
+        Clicked="backButton"
+        HorizontalOptions="Start"
+        BackgroundColor="Red"            
+        TextColor="White"/>
 
         <Label 
-    Text="Change time:"
-  Style="{StaticResource inputLabel}"/>
-
-
-
+        Text="Change time:"
+        Style="{StaticResource inputLabel}"/>
 
         <TimePicker 
-           Time="{Binding newTimeInput, Mode=TwoWay}"
-           Format="t"
-        />
-
+        Time="{Binding newTimeInput, Mode=TwoWay}"
+        Format="t"/>
 
         <Label 
-Text="Change name:"
- Style="{StaticResource inputLabel}" />
+        Text="Change name:"
+        Style="{StaticResource inputLabel}" />
 
         <Entry Text="{Binding eventInput, Mode=TwoWay}" 
-   Placeholder="enter event"
-   />
-
-
+        Placeholder="enter event"/>
 
         <Button 
         Text="OK"
         Clicked="confirmEvent"
-          HorizontalOptions="Center"
-         BackgroundColor="Green"            TextColor="White"
-/>
-
-
-
-
-
-
-
+        HorizontalOptions="Center"
+        BackgroundColor="Green"            
+        TextColor="White"/>
 
     </VerticalStackLayout>
 </ContentPage>

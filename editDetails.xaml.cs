@@ -8,16 +8,11 @@ public partial class editDetails : ContentPage
     public BlackEvent specificEvent;
     public BlackDay specificDate;
 
-
-
     public editDetails(MVVM sharedHub)
 	{
 		InitializeComponent();
         this.BindingContext = sharedHub;
-
         thisModel = sharedHub;
-
-  
     }
 
 
@@ -26,12 +21,9 @@ public partial class editDetails : ContentPage
         Navigation.PopAsync();
     }
 
-
-
-
     private void confirmEvent(object? sender, EventArgs e)
     {
-      //connect inputs to here
+        //connect inputs to here
         specificEvent = thisModel.userSpecifiedEvent;
         selectedTime = thisModel.newTimeInput;
         selectedName = thisModel.eventInput;
@@ -40,31 +32,8 @@ public partial class editDetails : ContentPage
         //edit the event object
         specificDate. editEvent(specificEvent,selectedTime,selectedName);
 
-
-
         thisModel.SaveProfileAsync(thisModel.outsourcedData);
-        
-
-
         Navigation.PopAsync();
-
-
-
     }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-}
+} //end of class

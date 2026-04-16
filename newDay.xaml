@@ -1,59 +1,46 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="INFT2051.enterDayDetails"
-              >
-    <VerticalStackLayout
-        Margin="25">
-
+             x:Class="INFT2051.enterDayDetails">
+    
+    <VerticalStackLayout Margin="25">
 
         <Button 
-     Text="CANCEL"
-     Clicked="backButton"
-     HorizontalOptions="Start"
-            BackgroundColor="Red"
-                        TextColor="White"
-/>
+        Text="CANCEL"
+        Clicked="backButton"
+        HorizontalOptions="Start"
+        BackgroundColor="Red"
+        TextColor="White"/>
 
         <Label 
-            Style="{StaticResource inputLabel}"
-            Text="Date:"
-           />
+        Style="{StaticResource inputLabel}"
+        Text="Date:"/>
   
-            <DatePicker 
-            Format="d"
-            Date="{Binding newDateInput, Mode=TwoWay}"
-           />
+        <DatePicker 
+        Format="d"
+        Date="{Binding newDateInput, Mode=TwoWay}"/>
         
-
         <Label 
-     Text="First event time:"
- Style="{StaticResource inputLabel}"
-  />
+        Text="First event time:"
+        Style="{StaticResource inputLabel}"/>
 
         <TimePicker 
-            Time="{Binding newTimeInput, Mode=TwoWay}"
-            Format="t"
-         />
-
+        Time="{Binding newTimeInput, Mode=TwoWay}"
+        Format="t"/>
 
         <Label 
- Text="Event name:"
- Style="{StaticResource inputLabel}" />
+        Text="Event name:"
+        Style="{StaticResource inputLabel}" />
         
         <Entry Text="{Binding eventInput, Mode=TwoWay}" 
-    Placeholder="enter event"
-    />
-
-
+        Placeholder="enter event"/>
 
         <Button 
-	        Text="OK"
-	        Clicked="confirmDate"
-             HorizontalOptions="Center"
+	    Text="OK"
+	    Clicked="confirmDate"
+        HorizontalOptions="Center"
         BackgroundColor="Green"
-            TextColor="White"
-	        />
+        TextColor="White"/>
         
     </VerticalStackLayout>
 </ContentPage>

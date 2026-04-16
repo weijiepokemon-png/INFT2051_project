@@ -1,19 +1,16 @@
-//using Microsoft.UI.Xaml.Controls;
+// using Microsoft.UI.Xaml.Controls;
 
 namespace INFT2051;
 
 public partial class focus : ContentPage
 {
-
     DisplayOrientation orientation = DeviceDisplay.Current.MainDisplayInfo.Orientation;
 
     public focus()
 	{
 		InitializeComponent();
-        this.SizeChanged += OnPageSizeChanged;
-
+        this.SizeChanged += OnPageSizeChanged; // subscribe to the page size
     }
-
 
     //when back to portrait
     private void OnPageSizeChanged(object sender, EventArgs e)
@@ -29,15 +26,4 @@ public partial class focus : ContentPage
         }
     }
 
-
-
-
-
-
-
-
-
-
-
-
-}
+} // end of class

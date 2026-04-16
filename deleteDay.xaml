@@ -1,97 +1,48 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="INFT2051.deleteDay"
-             >
-    <VerticalStackLayout>
-
-
+             x:Class="INFT2051.deleteDay">
+    
+    <VerticalStackLayout Margin="25">
 
         <Button 
-    Text="CANCEL"
-    Clicked="backButton"
-             HorizontalOptions="Start"
+        Text="CANCEL"
+        Clicked="backButton"
+        HorizontalOptions="Start"
         BackgroundColor="Red"
-                        TextColor="White"
-/>
-
+        TextColor="White"/>
 
         <Label 
-     Text="Select date:"
-                Style="{StaticResource inputLabel}"
-/>
-
+        Text="Select date:"
+        Style="{StaticResource inputLabel}"/>
 
         <!--dropdown of list of dates -->
         <Picker 
-  SelectedItem="{Binding userSpecifiedDate}"
-     ItemsSource="{Binding outsourcedData.blackCalandar}"
-     ItemDisplayBinding="{Binding date, StringFormat='{0:d}'}"
- />
-
-
+        SelectedItem="{Binding userSpecifiedDate}"
+        ItemsSource="{Binding outsourcedData.blackCalandar}"
+        ItemDisplayBinding="{Binding date, StringFormat='{0:d}'}"/>
 
         <Button 
-  Text="Change date"
-  Clicked="changeDate"
-  HorizontalOptions="Center"
-            Margin="5"
-                        TextColor="White"
-
-            BackgroundColor="Green"/>
-
+        Text="CHANGE DATE"
+        Clicked="changeDate"
+        HorizontalOptions="Center"
+        Margin="5"
+        TextColor="White"
+        BackgroundColor="Green"/>
 
         <Button 
         Text="DELETE DAY"
         Clicked="removeDay"
         HorizontalOptions="Center"
-                        TextColor="White"
+        TextColor="White"
+        BackgroundColor="Red"/>
 
-            BackgroundColor="Red"/>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        <!-- feedback that cannot kill last day-->
+        <Label
+        IsVisible="False"
+        x:Name="feedbackKillingDay"
+        Text="Cannot remove the last day. Edit it instead."
+        HorizontalTextAlignment="Center"/>
 
     </VerticalStackLayout>
 </ContentPage>

@@ -1,45 +1,33 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="INFT2051.preferences"
-             >
-    <VerticalStackLayout>
+<ContentPage 
+xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+x:Class="INFT2051.preferences">
+    
+    <VerticalStackLayout Margin="25">
+        
         <Button 
-     Text="CANCEL"
-     Clicked="backButton"
-     HorizontalOptions="Start"
-            BackgroundColor="Red"
-                        TextColor="White"
-/>
+        Text="CANCEL"
+        Clicked="backButton"
+        HorizontalOptions="Start"
+        BackgroundColor="Red"
+        TextColor="White"/>
 
         <Label 
-     Text="Dark mode:"
-                Style="{StaticResource inputLabel}"
-/>
+        Text="Dark mode:"
+        Style="{StaticResource inputLabel}"/>
 
         <Switch IsToggled="{Binding outsourcedData.darkTheme }" 
         Toggled="OnSwitchToggled" 
         OnColor="Green" 
         ThumbColor="White" />
 
-
         <Button 
-    Text="SAVE"
-    Clicked="saveTheme"
-     HorizontalOptions="Center"
-BackgroundColor="Green"
-    TextColor="White"
-    />
-
-
-
-
-
-
-
-
-
-
+        Text="SAVE"
+        Clicked="saveTheme"
+        HorizontalOptions="Center"
+        BackgroundColor="Green"
+        TextColor="White"/>
 
     </VerticalStackLayout>
 </ContentPage>

@@ -6,7 +6,6 @@ using System.Xml;
 using INFT2051;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
-
 public partial class enterDayDetails : ContentPage
 {
     //var to hold user input, for sending
@@ -22,10 +21,8 @@ public partial class enterDayDetails : ContentPage
         this.BindingContext = sharedHub;
 
         thisModel = sharedHub;//make a reference to the mvvm for code here
-
         //this script will get the data from mainpage, use popasync to refer to that same page. pushasync will born a new object
     }
-
 
     private void confirmDate(object? sender, EventArgs e)
     {
@@ -36,17 +33,12 @@ public partial class enterDayDetails : ContentPage
         thisModel.outsourcedData.addDay(selectedDate, selectedTime,selectedName);
         //where thismodel is the reference to the mvvm, then outsourced data is the calandar
 
-
         //save data into json
         thisModel.SaveProfileAsync(thisModel.outsourcedData);
         
-
         // go back to main page AFTER sending data to object
         Navigation.PopAsync(); 
-
-
     }
-
 
     // cancel button
     private void backButton(object? sender, EventArgs e) 

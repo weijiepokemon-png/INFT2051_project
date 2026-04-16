@@ -1,23 +1,30 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="INFT2051.focus"
-             >
-    <VerticalStackLayout>
+             x:Class="INFT2051.focus">
+
+    <VerticalStackLayout Margin="25">
+
         <Label 
-            Text="FOCUS MODE" 
-            />
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
+        Text="Rotate to portrait to return to timetable!" 
+        HorizontalTextAlignment="Start"
+        VerticalTextAlignment="Center"
+        FontSize="15"/>
+
+        <Label 
+        Text="FOCUS." 
+        HorizontalTextAlignment="Center"
+        VerticalTextAlignment="Center"
+        FontSize="90"
+        FontAttributes="Bold"
+        Margin="0,45,0,0"/>
+
+        <Label 
+        Text="Do your work, don't touch your phone." 
+        HorizontalTextAlignment="Center"
+        VerticalTextAlignment="Center"
+        FontSize="20"
+        Margin="0,0,0,0"/>
+
     </VerticalStackLayout>
 </ContentPage>

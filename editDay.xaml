@@ -1,81 +1,58 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="INFT2051.editDay"
-             >
-    <VerticalStackLayout>
-
-
+             x:Class="INFT2051.editDay" >
+    
+    <VerticalStackLayout Margin="25">
 
         <Button 
-Text="CANCEL"
-Clicked="backButton"
-     HorizontalOptions="Start"            TextColor="White"
-
-BackgroundColor="Red" />
-
-
-
-
+        Text="CANCEL"
+        Clicked="backButton"
+        HorizontalOptions="Start"           
+        TextColor="White"
+        BackgroundColor="Red" />
 
         <Label 
-     Text=" Select date:"
-   Style="{StaticResource inputLabel}"/>
-
+        Text=" Select date:"
+        Style="{StaticResource inputLabel}"/>
 
         <!--dropdown of list of dates -->
         <Picker 
-  SelectedItem="{Binding userSpecifiedDate, Mode=TwoWay}"
-     ItemsSource="{Binding outsourcedData.blackCalandar}"
-     ItemDisplayBinding="{Binding date, StringFormat='{0:d}'}"
-        />
-
-
-
-
+        SelectedItem="{Binding userSpecifiedDate, Mode=TwoWay}"
+        ItemsSource="{Binding outsourcedData.blackCalandar}"
+        ItemDisplayBinding="{Binding date, StringFormat='{0:d}'}"/>
 
         <Label 
-     Text="Select time:"
-     Style="{StaticResource inputLabel}" />
-
+        Text="Select time:"
+        Style="{StaticResource inputLabel}" />
 
         <!--dropdown of list of events, for the day selected above -->
         <Picker 
-  SelectedItem="{Binding userSpecifiedEvent ,Mode=TwoWay}"
-     ItemsSource="{Binding userSpecifiedDate.blackTimetable}"
-     ItemDisplayBinding="{Binding blackTime, StringFormat='{0:hh\\:mm}'}"
- />
-
-
+        SelectedItem="{Binding userSpecifiedEvent ,Mode=TwoWay}"
+        ItemsSource="{Binding userSpecifiedDate.blackTimetable}"
+        ItemDisplayBinding="{Binding blackTime, StringFormat='{0:hh\\:mm}'}"/>
 
         <Button 
-Text="Edit event"
-Clicked="editButton"
-     HorizontalOptions="Center"
-BackgroundColor="Green"
-                        TextColor="White"
-/>
-
-
-                
+        Text="EDIT EVENT"
+        Clicked="editButton"
+        HorizontalOptions="Center"
+        BackgroundColor="Green"
+        TextColor="White"/>
+       
         <Button 
-Text="REMOVE EVENT"
-Clicked="killEvent"
-            Margin="0,20,0,0"
-                HorizontalOptions="Center"
-BackgroundColor="Red"
-                        TextColor="White"
-/>
+        Text="REMOVE EVENT"
+        Clicked="killEvent"
+        Margin="0,5,0,0"
+        HorizontalOptions="Center"
+        BackgroundColor="Red"
+        TextColor="White"/>
 
-
-
-
-
-
-
-
-
-
+        <!-- feedback that cannot kill last event-->
+        <Label
+        IsVisible="False"
+        x:Name="feedbackKillingEvent"
+        Text="Cannot remove the last Event. Edit it instead."
+        HorizontalTextAlignment="Center" />
 
     </VerticalStackLayout>
 </ContentPage>

@@ -3,23 +3,19 @@ namespace INFT2051;
 public partial class preferences : ContentPage
 {
     public bool theme;
+    public MVVM thisModel; //connect to mvvvm
 
-    public MVVM thisModel;
     public preferences(MVVM sharedHub)
 	{
 		InitializeComponent();
         this.BindingContext = sharedHub;
-
         thisModel = sharedHub;
     }
 
-
-
-
+    // switch input when flicked
     void OnSwitchToggled(object sender, ToggledEventArgs e)
     {
-        // e.Value is the new boolean state
-        theme = e.Value;
+        theme = e.Value; // e.Value is the new boolean state
 
         //if statement to change activate theme
         if (theme)
@@ -30,34 +26,21 @@ public partial class preferences : ContentPage
         {
             Application.Current.UserAppTheme = AppTheme.Light;
         }
-         
-
     }
 
 
-
+    // ok button
     private void saveTheme(object? sender, EventArgs e)
     {
-
         thisModel.outsourcedData.darkTheme = theme;
-
-        //save data into json
-        thisModel.SaveProfileAsync(thisModel.outsourcedData);
-
-
-        // go back to main page AFTER sending data to object
-        Navigation.PopAsync();
-
-
+        thisModel.SaveProfileAsync(thisModel.outsourcedData);   //save data into json
+        Navigation.PopAsync(); // go back to main page AFTER sending data to object
     }
 
-
-
+    //back button
     private void backButton(object? sender, EventArgs e)
     {
         Navigation.PopAsync();  
     }
 
-
-
-}
+} //end of class

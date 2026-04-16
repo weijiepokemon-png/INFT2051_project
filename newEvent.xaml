@@ -1,102 +1,49 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="INFT2051.newEvent"
-            >
-    <VerticalStackLayout
-        >
-
-
+             x:Class="INFT2051.newEvent" >
+    
+    <VerticalStackLayout Margin="25">
 
         <Button 
-    Text="CANCEL"
-    Clicked="backButton"
-        HorizontalOptions="Start"            TextColor="White"
-
-BackgroundColor="Red" />
+        Text="CANCEL"
+        Clicked="backButton"
+        HorizontalOptions="Start"
+        TextColor="White"
+        BackgroundColor="Red" />
 
         <Label 
-           Text="Select date:"
-            Style="{StaticResource inputLabel}"/>
+        Text="Select date:"
+        Style="{StaticResource inputLabel}"/>
 
-       <!--dropdown of list of dates -->
+        <!--dropdown of list of dates -->
         <Picker 
-         SelectedItem="{Binding userSpecifiedDate}"
-            ItemsSource="{Binding outsourcedData.blackCalandar}"
-            ItemDisplayBinding="{Binding date, StringFormat='{0:d}'}"
-        />
-
-
-
-
-
-
-
-
+        SelectedItem="{Binding userSpecifiedDate}"
+        ItemsSource="{Binding outsourcedData.blackCalandar}"
+        ItemDisplayBinding="{Binding date, StringFormat='{0:d}'}"/>
 
         <Label 
-    Text="New event time:"
-    Style="{StaticResource inputLabel}" />
+        Text="New event time:"
+        Style="{StaticResource inputLabel}" />
 
         <TimePicker 
-           Time="{Binding newTimeInput, Mode=TwoWay}"
-           Format="t"
-        />
-
+        Time="{Binding newTimeInput, Mode=TwoWay}"
+        Format="t"/>
 
         <Label 
-Text="Event name:"
-  Style="{StaticResource inputLabel}"/>
+        Text="Event name:"
+        Style="{StaticResource inputLabel}"/>
 
-        <Entry Text="{Binding eventInput, Mode=TwoWay}" 
-   Placeholder="enter event"
-   />
-
-
+        <Entry 
+        Text="{Binding eventInput, Mode=TwoWay}" 
+        Placeholder="enter event"/>
 
         <Button 
         Text="OK"
         Clicked="confirmEvent"
-        HorizontalOptions="Center"             TextColor="White"
-
-            BackgroundColor="Green"/>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        HorizontalOptions="Center"
+        TextColor="White"
+        BackgroundColor="Green"/>
 
     </VerticalStackLayout>
 </ContentPage>

@@ -13,8 +13,7 @@ public class BlackEvent
     public string blackDescription { get; set; }
 
     [JsonPropertyName("JSON-time")]
- public TimeSpan blackTime { get; set; }
-
+    public TimeSpan blackTime { get; set; }
 
     public BlackEvent() { } //for the sake of json
 
@@ -25,8 +24,4 @@ public class BlackEvent
         this.blackTime = newTime;
     }
 
-
-
-
 } //end of class
-
